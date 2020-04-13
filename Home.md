@@ -1,10 +1,10 @@
-Welcome to the Single-particle-cryo-EM-data-processing wiki!
+# Welcome to the Single-particle-cryo-EM-data-processing wiki!
 
 
-2D reference-free classification
+## 2D reference-free classification
 Unlike 3D analysis, which requires an initial model as a starting point, 2D classification of single particle EM data can be run without an 'initial model.'
 
-2D classification results are a way to visualize how your 2D images will cluster together into homogenous class averages without any model required.
+### 2D classification results are a way to visualize how your 2D images will cluster together into homogenous class averages without any model required.
 
 Methods for 2D classification
 How does 2D classification work?
